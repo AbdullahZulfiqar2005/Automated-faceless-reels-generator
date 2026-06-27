@@ -1,0 +1,25 @@
+# ──────────────────────────────────────────────────
+#  Faceless Video Pipeline — 100% Free Dependencies
+# ──────────────────────────────────────────────────
+ 
+# HTTP & scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+feedparser>=6.0.10
+ 
+# LLM — Gemini 2.0 Flash (free tier, 1500 req/day)
+google-genai>=0.8.0
+ 
+# TTS — Microsoft Edge TTS (completely free, no key)
+edge-tts>=6.1.9
+ 
+# Transcription — Whisper runs locally, free forever
+openai-whisper>=20231117
+ 
+# Whisper needs PyTorch — CPU-only build (smaller download)
+# Run this separately:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+ 
+# Utility
+python-dotenv>=1.0.0     # optional: auto-load .env file
+ 
